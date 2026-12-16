@@ -1,0 +1,59 @@
+/* DATA DESCRIPTION:
+Citation:	Grobe, Hannes; Mackensen, Andreas (1996): Sedimentology of core PS1367-2 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.51578, 
+	In supplement to: Grobe, H; Mackensen, A (1992): Late Quaternary climatic cycles as recorded in sediments from the Antarctic continental margin. In: Kennett, James P & Warnke, Detlef A (eds.), The Antarctic Paleoenvironment: a perspective on Global Change, Antarctic Research Series, American Geophysical Union, DOI:10.1029/AR056p0349, 56, 349-376, https://doi.org/10.1029/AR056p0349
+Keyword(s):	gcmd1
+Related to:	Grobe, Hannes; Fütterer, Dieter K; Hubberten, Hans-Wolfgang; Kuhn, Gerhard; Mackensen, Andreas (1993): Zur Entwicklung der spätquartären Sedimentfazies im Südpolarmeer. Zeitschrift der Deutschen Geologischen Gesellschaft, 144, 330-351, hdl:10013/epic.11663.d001
+Further details:	Plot of sedimentological analysis on core PS1367-2. hdl:10013/epic.44117.d002
+Project(s):	Paleoenvironmental Reconstructions from Marine Sediments @ AWI (AWI_Paleo) (URI: https://www.awi.de/en/science/geosciences/marine-geology.html)
+Coverage:	LATITUDE: -72.333330 * LONGITUDE: -16.500000
+	DATE/TIME START: 1985-12-18T23:15:00 * DATE/TIME END: 1985-12-18T23:15:00
+	MINIMUM DEPTH, sediment/rock: 0.01 m * MAXIMUM DEPTH, sediment/rock: 2.30 m
+Event(s):	PS1367-2 (PS08/333) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1367-stationcard.pdf) * LATITUDE: -72.333330 * LONGITUDE: -16.500000 * DATE/TIME: 1985-12-18T23:15:00 * ELEVATION: -307.0 m * PENETRATION: 2.7 m * RECOVERY: 2.38 m * LOCATION: Camp Norway * CAMPAIGN: ANT-IV/3 (PS08) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: 3 core sections: 0-0.38, 0.38-1.38, 1.38-2.38 m
+Parameter(s):	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	Water content, wet mass [%] (Water wm) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html)
+	Calcium carbonate [%] (CaCO3) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: Element analysis coulometric
+	Carbon, organic, total [%] (TOC) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: Element analysis coulometric
+	Sand [%] (Sand) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: Grain size, sieving/settling tube
+	Silt [%] (Silt) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: Grain size, sieving/settling tube
+	Size fraction < 0.002 mm, clay [%] (<2 µm) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: Grain size, sieving/settling tube
+	Smectite [%] (Sme) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: X-ray diffraction TEXTUR, clay fraction
+	Illite [%] (Ill) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: X-ray diffraction TEXTUR, clay fraction
+	Chlorite [%] (Chl) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: X-ray diffraction TEXTUR, clay fraction
+	Kaolinite [%] (Kln) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: X-ray diffraction TEXTUR, clay fraction
+	Talc (Area, 9.37Å) [cps] (Tlc A 9.37Å) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: X-ray diffraction TEXTUR, clay fraction
+	Amphibole [%] (Amp) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: X-ray diffraction TEXTUR, clay fraction
+	Quartz [%] (Qz) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: X-ray diffraction TEXTUR, clay fraction
+	Feldspar [%] (Fsp) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: X-ray diffraction TEXTUR, clay fraction
+	Radiolarians [%] (Rad) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: Stereo microscope, incident light (Wild M7A/S) (URI: https://hdl.handle.net/10013/epic.39386.d001) * COMMENT: analysis of >63 µm fraction
+	Radiolarians [%] (Rad) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: Stereo microscope, incident light (Wild M7A/S) (URI: https://hdl.handle.net/10013/epic.39386.d001)
+	Neogloboquadrina pachyderma sinistral, δ18O [‰ PDB] (N. pachyderma s δ18O) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: Mass spectrometer Finnigan MAT 251
+	Neogloboquadrina pachyderma sinistral, δ13C [‰ PDB] (N. pachyderma s δ13C) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: Mass spectrometer Finnigan MAT 251
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	448 data points
+*/
+Depth sed [m]	Water wm [%]	CaCO3 [%] (Element analysis coulometric)	TOC [%] (Element analysis coulometric)	Sand [%] (Grain size, sieving/settling ...)	Silt [%] (Grain size, sieving/settling ...)	<2 µm [%] (Grain size, sieving/settling ...)	Sme [%] (X-ray diffraction TEXTUR, cla...)	Ill [%] (X-ray diffraction TEXTUR, cla...)	Chl [%] (X-ray diffraction TEXTUR, cla...)	Kln [%] (X-ray diffraction TEXTUR, cla...)	Tlc A 9.37Å [cps] (X-ray diffraction TEXTUR, cla...)	Amp [%] (X-ray diffraction TEXTUR, cla...)	Qz [%] (X-ray diffraction TEXTUR, cla...)	Fsp [%] (X-ray diffraction TEXTUR, cla...)	Rad [%] (analysis of >63 µm fraction, ...)	Rad [%] (Stereo microscope, incident l...)	N. pachyderma s δ18O [‰ PDB] (Mass spectrometer Finnigan MA...)	N. pachyderma s δ13C [‰ PDB] (Mass spectrometer Finnigan MA...)
+0.01	33.24	0.26	0.481	41.10	37.78	21.12	14.1	44.4	38.5	3.0	5	2.28	69.76	27.96	12.00	4.93	3.501	0.729
+0.08	42.26	0.11	0.879	8.26	43.97	47.76	11.0	36.4	50.9	1.6	2	1.31	77.65	21.04	12.00	0.99	3.494	0.774
+0.14	39.42	0.31	0.882	17.46	40.61	41.93	13.2	44.4	39.0	3.3	3	1.81	69.66	28.53	20.00	3.49		
+0.23	26.42	0.66	0.371	37.53	33.70	28.77	13.2	35.2	48.4	3.2	4	1.97	70.85	27.18	10.00	3.75	4.007	0.319
+0.32	25.80	0.57	0.571	41.73	31.63	26.64	13.2	34.2	49.8	2.8	3	1.89	73.43	24.68	8.00	3.34	4.079	0.107
+0.40	14.56	0.70	0.530	56.57	24.72	18.72	12.5	30.6	56.1	0.8	3	1.53	77.28	21.19	2.00	1.13	4.255	0.045
+0.50	14.65	1.04	0.426	56.62	24.38	19.00	15.0	31.1	51.2	2.7	3	1.61	74.21	24.18	4.00	2.26	3.945	0.431
+0.60	14.36	0.64	0.577	57.83	23.48	18.69	12.6	28.3	57.2	1.9	2	1.77	75.72	22.51	0.00	0.00	4.274	-0.568
+0.70	12.97	1.15	0.360	57.28	24.04	18.67	16.9	32.8	47.8	2.4	3	1.73	68.38	29.89	0.00	0.00	4.247	-0.807
+0.80	15.94	0.88	0.375	54.56	25.46	19.98	13.8	30.6	53.7	2.0	3	1.55	77.09	21.36	0.00	0.00	4.256	-0.477
+0.90	16.73	0.93	0.330	54.16	26.01	19.83	13.5	28.8	57.1	0.5	3	1.52	78.48	20.00	0.00	0.00	4.300	-0.395
+1.00	26.96	0.68	0.631	37.59	33.41	29.00	12.0	39.3	45.0	3.6	3	1.89	73.40	24.71	24.00	9.02	3.325	0.351
+1.10	26.63	1.02	0.538	43.14	30.94	25.93	16.3	37.9	41.6	4.1	3	2.11	70.78	27.10	18.00	7.76	4.189	-0.372
+1.20	28.95	0.66	0.660	37.31	33.24	29.45	14.9	41.2	37.5	6.5	3	1.48	69.61	28.90	22.00	8.21	4.133	0.294
+1.30	21.80	0.94	0.405	44.64	30.54	24.82	13.9	36.5	49.3	0.3	4	1.44	70.62	27.94	6.00	2.68	4.196	0.006
+1.40	22.59	1.12	0.552	48.67	28.56	22.78	15.1	30.3	52.0	2.6	3	1.47	74.60	23.93	8.00	3.89	4.218	-0.058
+1.50	18.47	0.91	0.370	52.20	27.96	19.84	16.4	33.0	49.0	1.6	2	2.29	73.41	24.29	0.00	0.00	4.168	-0.519
+1.60	18.67	1.02	0.296	52.55	26.12	21.33	18.1	31.8	47.2	3.0	3	1.78	69.85	28.37	4.00	2.10	4.134	0.114
+1.70	26.09	0.50	0.486	47.66	29.10	23.24	13.9	35.9	47.2	2.9	3	1.95	71.18	26.87	8.00	3.81	4.382	-0.079
+1.80	22.59	0.82	0.488	48.11	28.79	23.11	16.5	37.6	44.2	1.7	4	1.64	68.96	29.40	4.00	1.92	3.921	0.256
+1.90	23.04	0.51	0.457	46.90	28.87	24.22	13.8	36.0	45.0	5.2	3	1.90	71.43	26.67	4.00	1.88	3.908	-0.019
+2.00	18.48	0.88	0.503	52.25	26.37	21.38	17.6	36.6	43.3	2.5	3	2.00	70.90	27.10	4.00	2.09	4.036	0.173
+2.10	14.00	1.21	0.419	50.46	27.75	21.79	18.0	27.5	50.3	4.2	3	1.69	74.18	24.13	0.00	0.00	4.261	-0.702
+2.20	14.77	1.38	0.494	48.74	29.06	22.20	16.8	29.9	48.9	4.4	3	1.19	74.22	24.59	0.00	0.00	4.408	-1.574
+2.30	14.51	1.13	0.343	50.00	29.07	20.93	16.6	32.7	48.0	2.7	2	1.98	71.63	26.39	0.00	0.00	4.426	-1.484

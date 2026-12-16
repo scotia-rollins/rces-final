@@ -1,0 +1,35 @@
+/* DATA DESCRIPTION:
+Citation:	Grobe, Hannes; Mackensen, Andreas (1992): Sedimentology of core PS1640-2 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.51690, 
+	In supplement to: Grobe, H; Mackensen, A (1992): Late Quaternary climatic cycles as recorded in sediments from the Antarctic continental margin. In: Kennett, James P & Warnke, Detlef A (eds.), The Antarctic Paleoenvironment: a perspective on Global Change, Antarctic Research Series, American Geophysical Union, DOI:10.1029/AR056p0349, 56, 349-376, https://doi.org/10.1029/AR056p0349
+Related to:	Grobe, Hannes; Fütterer, Dieter K; Hubberten, Hans-Wolfgang; Kuhn, Gerhard; Mackensen, Andreas (1993): Zur Entwicklung der spätquartären Sedimentfazies im Südpolarmeer. Zeitschrift der Deutschen Geologischen Gesellschaft, 144, 330-351, hdl:10013/epic.11663.d001
+Project(s):	Paleoenvironmental Reconstructions from Marine Sediments @ AWI (AWI_Paleo) (URI: https://www.awi.de/en/science/geosciences/marine-geology.html)
+Coverage:	LATITUDE: -70.337500 * LONGITUDE: -11.659160
+	DATE/TIME START: 1988-02-25T18:55:00 * DATE/TIME END: 1988-02-25T18:55:00
+	MINIMUM DEPTH, sediment/rock: 0.01 m * MAXIMUM DEPTH, sediment/rock: 0.50 m
+Event(s):	PS1640-2 (PS12/492) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1640-stationcard.pdf) * LATITUDE: -70.337500 * LONGITUDE: -11.659160 * DATE/TIME: 1988-02-25T18:55:00 * ELEVATION: -2103.0 m * PENETRATION: 0.3 m * RECOVERY: 0.3 m * LOCATION: Kapp Norvegia * CAMPAIGN: ANT-VI/3 (PS12) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MultiCorer (MUC)
+Parameter(s):	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	Size fraction > 2 mm, gravel [%] (>2 mm) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: Grain size, sieving
+	Sand [%] (Sand) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: Grain size, sieving/settling tube
+	Silt [%] (Silt) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: Grain size, sieving/settling tube
+	Size fraction < 0.002 mm, clay [%] (<2 µm) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: Grain size, sieving/settling tube
+	Smectite [%] (Sme) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: X-ray diffraction TEXTUR, clay fraction
+	Illite [%] (Ill) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: X-ray diffraction TEXTUR, clay fraction
+	Chlorite [%] (Chl) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: X-ray diffraction TEXTUR, clay fraction
+	Kaolinite [%] (Kln) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: X-ray diffraction TEXTUR, clay fraction
+	Talc (Area, 9.37Å) [cps] (Tlc A 9.37Å) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: X-ray diffraction TEXTUR, clay fraction
+	Amphibole [%] (Amp) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: X-ray diffraction TEXTUR, clay fraction
+	Quartz [%] (Qz) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: X-ray diffraction TEXTUR, clay fraction
+	Feldspar [%] (Fsp) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: X-ray diffraction TEXTUR, clay fraction
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	108 data points
+*/
+Depth sed [m]	>2 mm [%]	Sand [%]	Silt [%]	<2 µm [%]	Sme [%]	Ill [%]	Chl [%]	Kln [%]	Tlc A 9.37Å [cps]	Amp [%]	Qz [%]	Fsp [%]
+0.01	2.74	1.72	49.99	48.29	7.5	77.1	14.4	1.0	5	3.05	74.61	22.34
+0.06	0.00	0.00	49.33	50.67	7.1	70.3	22.6	0.0	6	2.79	80.72	16.49
+0.12	0.04	0.91	46.61	52.49	6.5	71.8	21.0	0.7	5	2.75	82.29	14.97
+0.18	0.00	0.42	44.61	54.97	6.4	74.8	16.3	2.4	8	3.10	74.75	22.14
+0.24	0.00	0.64	45.79	53.57	3.9	78.5	15.0	2.6	7	2.68	78.64	18.67
+0.30	0.00	1.18	46.71	52.11	4.4	74.6	18.2	2.7	7	2.54	82.03	15.43
+0.36	0.00	0.58	59.68	39.74	10.7	66.5	21.4	1.4	6	3.03	79.80	17.17
+0.42	0.00	1.02	47.80	51.18	7.4	69.9	20.4	2.3	5	2.81	79.36	17.83
+0.50	0.23	2.18	40.08	57.74	8.3	65.1	26.0	0.6	4	3.31	80.18	16.52

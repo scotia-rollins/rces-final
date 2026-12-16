@@ -1,0 +1,77 @@
+/* DATA DESCRIPTION:
+Citation:	Grobe, Hannes; Mackensen, Andreas (1992): Ice rafted debris (> 2 mm gravel) distribution in sediment core PS1006-1 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.50169, 
+	In supplement to: Grobe, H; Mackensen, A (1992): Late Quaternary climatic cycles as recorded in sediments from the Antarctic continental margin. In: Kennett, James P & Warnke, Detlef A (eds.), The Antarctic Paleoenvironment: a perspective on Global Change, Antarctic Research Series, American Geophysical Union, DOI:10.1029/AR056p0349, 56, 349-376, https://doi.org/10.1029/AR056p0349
+Related to:	Grobe, Hannes (1986): Spätpleistozäne Sedimentationsprozesse am antarktischen Kontinentalhang vor Kapp Norvegia, östliche Weddell See. Berichte zur Polarforschung = Reports on Polar Research, 27, 121 pp, https://doi.org/10.2312/BzP_0027_1986
+	Grobe, Hannes; Fütterer, Dieter K; Hubberten, Hans-Wolfgang; Kuhn, Gerhard; Mackensen, Andreas (1993): Zur Entwicklung der spätquartären Sedimentfazies im Südpolarmeer. Zeitschrift der Deutschen Geologischen Gesellschaft, 144, 330-351, hdl:10013/epic.11663.d001
+Project(s):	Paleoenvironmental Reconstructions from Marine Sediments @ AWI (AWI_Paleo) (URI: https://www.awi.de/en/science/geosciences/marine-geology.html)
+Coverage:	LATITUDE: -71.493000 * LONGITUDE: -13.271830
+	DATE/TIME START: 1983-02-06T00:00:00 * DATE/TIME END: 1983-02-06T00:00:00
+	MINIMUM DEPTH, sediment/rock: 0.01 m * MAXIMUM DEPTH, sediment/rock: 0.61 m
+Event(s):	PS1006-1 (PS01/132) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1006-stationcard.pdf) * LATITUDE: -71.493000 * LONGITUDE: -13.271830 * DATE/TIME: 1983-02-06T00:00:00 * ELEVATION: -234.0 m * PENETRATION: 0.6 m * RECOVERY: 0.55 m * LOCATION: Kapp Norvegia * CAMPAIGN: ANT-I/2 (PS01) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Gravity corer (Kiel type) (SL)
+Parameter(s):	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	Ice rafted debris, number of gravel [#/10 cm**3] (IRD gravel) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: IRD-Counting (Grobe, 1987) (URI: hdl:10013/epic.29587.d001)
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	61 data points
+*/
+Depth sed [m]	IRD gravel [#/10 cm**3]
+0.01	11
+0.02	12
+0.03	13
+0.04	14
+0.05	14
+0.06	14
+0.07	14
+0.08	11
+0.09	13
+0.10	11
+0.11	15
+0.12	13
+0.13	12
+0.14	11
+0.15	14
+0.16	15
+0.17	13
+0.18	15
+0.19	11
+0.20	11
+0.21	12
+0.22	14
+0.23	15
+0.24	12
+0.25	11
+0.26	11
+0.27	13
+0.28	14
+0.29	15
+0.30	15
+0.31	15
+0.32	11
+0.33	12
+0.34	15
+0.35	15
+0.36	12
+0.37	11
+0.38	13
+0.39	15
+0.40	14
+0.41	13
+0.42	12
+0.43	12
+0.44	12
+0.45	11
+0.46	11
+0.47	15
+0.48	13
+0.49	14
+0.50	15
+0.51	13
+0.52	12
+0.53	14
+0.54	15
+0.55	16
+0.56	11
+0.57	13
+0.58	14
+0.59	15
+0.60	15
+0.61	15

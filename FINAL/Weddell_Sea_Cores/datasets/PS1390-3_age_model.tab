@@ -1,0 +1,30 @@
+/* DATA DESCRIPTION:
+Citation:	Grobe, Hannes; Mackensen, Andreas (1992): Age model of sediment core PS1390-3 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.50557, 
+	In supplement to: Grobe, H; Mackensen, A (1992): Late Quaternary climatic cycles as recorded in sediments from the Antarctic continental margin. In: Kennett, James P & Warnke, Detlef A (eds.), The Antarctic Paleoenvironment: a perspective on Global Change, Antarctic Research Series, American Geophysical Union, DOI:10.1029/AR056p0349, 56, 349-376, https://doi.org/10.1029/AR056p0349
+Related to:	Grobe, Hannes; Fütterer, Dieter K; Hubberten, Hans-Wolfgang; Kuhn, Gerhard; Mackensen, Andreas (1993): Zur Entwicklung der spätquartären Sedimentfazies im Südpolarmeer. Zeitschrift der Deutschen Geologischen Gesellschaft, 144, 330-351, hdl:10013/epic.11663.d001
+Project(s):	Paleoenvironmental Reconstructions from Marine Sediments @ AWI (AWI_Paleo) (URI: https://www.awi.de/en/science/geosciences/marine-geology.html)
+Coverage:	LATITUDE: -69.633330 * LONGITUDE: -6.433330
+	DATE/TIME START: 1985-12-29T15:01:00 * DATE/TIME END: 1985-12-29T15:01:00
+	MINIMUM DEPTH, sediment/rock: 0.00 m * MAXIMUM DEPTH, sediment/rock: 9.80 m
+Event(s):	PS1390-3 (PS08/368) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1390-stationcard.pdf) * LATITUDE: -69.633330 * LONGITUDE: -6.433330 * DATE/TIME: 1985-12-29T15:01:00 * ELEVATION: -2726.0 m * PENETRATION: 11.3 m * RECOVERY: 9.94 m * LOCATION: Atka Bay * CAMPAIGN: ANT-IV/3 (PS08) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: 10 core sections: 0-0.97, 0.97-1.97, 1.97-2.97, 2.97-3.97, 3.97-4.97, 4.97-5.94, 5.94-6.94, 6.94-7.94, 7.94-8.94, 8.94-9.94 m
+Parameter(s):	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	Age model [ka] (Age model) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html)
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	15 data points
+*/
+Depth sed [m]	Age model [ka]
+0.00	1.00
+0.60	12.00
+0.95	74.00
+1.80	111.00
+2.70	130.00
+3.20	180.00
+4.20	205.00
+5.10	225.00
+5.90	244.00
+6.20	282.00
+6.80	339.00
+7.00	362.00
+8.30	423.00
+8.90	478.00
+9.80	520.00

@@ -1,0 +1,26 @@
+/* DATA DESCRIPTION:
+Citation:	Grobe, Hannes; Mackensen, Andreas (1992): Water and carbon content of sediment core PS1389-1 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.51623, 
+	In supplement to: Grobe, H; Mackensen, A (1992): Late Quaternary climatic cycles as recorded in sediments from the Antarctic continental margin. In: Kennett, James P & Warnke, Detlef A (eds.), The Antarctic Paleoenvironment: a perspective on Global Change, Antarctic Research Series, American Geophysical Union, DOI:10.1029/AR056p0349, 56, 349-376, https://doi.org/10.1029/AR056p0349
+Related to:	Grobe, Hannes; Fütterer, Dieter K; Hubberten, Hans-Wolfgang; Kuhn, Gerhard; Mackensen, Andreas (1993): Zur Entwicklung der spätquartären Sedimentfazies im Südpolarmeer. Zeitschrift der Deutschen Geologischen Gesellschaft, 144, 330-351, hdl:10013/epic.11663.d001
+Project(s):	Paleoenvironmental Reconstructions from Marine Sediments @ AWI (AWI_Paleo) (URI: https://www.awi.de/en/science/geosciences/marine-geology.html)
+Coverage:	LATITUDE: -69.230000 * LONGITUDE: -5.991660
+	DATE/TIME START: 1985-12-29T06:43:00 * DATE/TIME END: 1985-12-29T06:43:00
+	MINIMUM DEPTH, sediment/rock: 0.01 m * MAXIMUM DEPTH, sediment/rock: 0.38 m
+Event(s):	PS1389-1 (PS08/367) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1389-stationcard.pdf) * LATITUDE: -69.230000 * LONGITUDE: -5.991660 * DATE/TIME: 1985-12-29T06:43:00 * ELEVATION: -2282.0 m * PENETRATION: 0.38 m * RECOVERY: 0.38 m * LOCATION: Atka Bay * CAMPAIGN: ANT-IV/3 (PS08) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+Parameter(s):	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	Water content, wet mass [%] (Water wm) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html)
+	Calcium carbonate [%] (CaCO3) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: Element analyser CHN, LECO (URI: http://www.leco.com/)
+	Carbon, organic, total [%] (TOC) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: Element analyser CHN, LECO (URI: http://www.leco.com/)
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	27 data points
+*/
+Depth sed [m]	Water wm [%]	CaCO3 [%]	TOC [%]
+0.01	50.59	1.33	0.410
+0.05	45.30	0.08	0.270
+0.10	40.19	0.00	0.220
+0.15	36.96	0.00	0.220
+0.20	38.80	0.00	0.240
+0.25	38.72	0.00	0.210
+0.28	38.49	0.00	0.210
+0.33	42.82	0.00	0.310
+0.38	43.82	0.00	0.320

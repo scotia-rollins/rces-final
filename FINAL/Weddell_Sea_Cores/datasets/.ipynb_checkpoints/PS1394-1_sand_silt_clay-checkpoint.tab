@@ -1,0 +1,25 @@
+/* DATA DESCRIPTION:
+Citation:	Grobe, Hannes; Mackensen, Andreas (1992): Distribution of sand, silt, clay in sediment core PS1394-1 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.57597, 
+	In supplement to: Grobe, H; Mackensen, A (1992): Late Quaternary climatic cycles as recorded in sediments from the Antarctic continental margin. In: Kennett, James P & Warnke, Detlef A (eds.), The Antarctic Paleoenvironment: a perspective on Global Change, Antarctic Research Series, American Geophysical Union, DOI:10.1029/AR056p0349, 56, 349-376, https://doi.org/10.1029/AR056p0349
+Project(s):	Paleoenvironmental Reconstructions from Marine Sediments @ AWI (AWI_Paleo) (URI: https://www.awi.de/en/science/geosciences/marine-geology.html)
+Coverage:	LATITUDE: -70.085000 * LONGITUDE: -6.681660
+	DATE/TIME START: 1985-12-31T06:32:00 * DATE/TIME END: 1985-12-31T06:32:00
+	MINIMUM DEPTH, sediment/rock: 0.01 m * MAXIMUM DEPTH, sediment/rock: 0.34 m
+Event(s):	PS1394-1 (PS08/374) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1394-stationcard.pdf) * LATITUDE: -70.085000 * LONGITUDE: -6.681660 * DATE/TIME: 1985-12-31T06:32:00 * ELEVATION: -1938.0 m * PENETRATION: 0.34 m * RECOVERY: 0.34 m * LOCATION: Atka Bay * CAMPAIGN: ANT-IV/3 (PS08) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+Parameter(s):	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	Sand [%] (Sand) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: Grain size, sieving/settling tube
+	Silt [%] (Silt) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: Grain size, sieving/settling tube
+	Size fraction < 0.002 mm, clay [%] (<2 µm) * PI: Grobe, Hannes (https://orcid.org/0000-0002-4133-2218, hannes.grobe@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html) * METHOD/DEVICE: Grain size, sieving/settling tube
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	27 data points
+*/
+Depth sed [m]	Sand [%]	Silt [%]	<2 µm [%]
+0.01	4.11	63.66	32.23
+0.05	2.79	62.38	34.83
+0.10	1.81	50.21	47.98
+0.15	1.48	59.98	38.54
+0.20	2.40	63.47	34.13
+0.25	2.40	56.10	41.50
+0.28	1.42	66.15	32.43
+0.31	3.13	56.92	39.96
+0.34	2.23	57.17	40.60
